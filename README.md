@@ -15,8 +15,6 @@ The framework has two connected stages:
 - Validation accuracy on the SLIF Tomato dataset: 97.17%
 - External accuracy on the TFDD dataset: 29.41% (macro F1-score 28.80%), which shows limited cross-dataset generalization.
 
-## Installation
-pip install -r requirements.txt
 
 ## Usage
 Open final_project.ipynb in Jupyter Notebook or Google Colab and run the cells in order."
